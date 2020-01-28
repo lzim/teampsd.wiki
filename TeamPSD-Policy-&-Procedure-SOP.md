@@ -3,23 +3,23 @@
 ## Table of Contents
 
 * [Policy](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#policy)
-* [Scope](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#scope)
-* [Purpose](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#Purpose)
-* [Governing Principles](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#Governing-Principles)
-* [Responsibilities](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#responsibilities)
+    * [Scope](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#scope)
+    * [Purpose](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#Purpose)
+    * [Governing Principles](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#Governing-Principles)
+    * [Responsibilities](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#responsibilities)
 * [Workgroups](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#workgroups)
 * [Definitions](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#definitions)
 * [GitHub Labels Table](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#GitHub-Labels-Table)
 * [Kanban Management System](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#Kanban-Management-System)
-* [issue_tracker](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#issue_tracker)
-* [feature_tracker](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#feature_tracker)
-* [document_tracker](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#document_tracker)
-* [manuscript_tracker](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#manuscript_tracker)
+    * [issue_tracker](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#issue_tracker)
+    * [feature_tracker](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#feature_tracker)
+    * [document_tracker](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#document_tracker)
+    * [manuscript_tracker](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#manuscript_tracker)
 * [pull_requests](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#pull_requests)
 * [Monthly Sprint Management](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#Monthly-Sprint:-Management-and-Coordination-of-Milestones-and-Action-Items)
-* [Workgroup Leads Meeting](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#workgroup-leads-&-support-workgroups-meetings)
+* [Workgroup Leads & Support Workgroups Meeting](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#workgroup-leads-&-support-workgroups-meetings)
 * [Appendices](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#appendices)
-* [Appendix 1 - issue_template](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#appendix-1--issue-template)
+    * [Appendix 1 - issue_template](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#appendix-1--issue-template)
 
 
 
@@ -237,14 +237,14 @@ Standard Agenda
 ### Appendix 1 – Issue template 
 
 Title: Deadline (to be added or edited during Workgroup Leads or Support Workgroups meeting) + Product: Short description (ex. 8/12 AGG: Missing feedback loop)
-**1. Add description:** 
-<< Paste screenshots here>>
+**1. Add description:**   
+<< Paste screenshots here>>   
  
-**2. Click on the right:**
-a. **Projects** - assign to **issue_tracker.**
-b. **Assignee** - assign relevant team members.
-c. **Labels**- review and select labels to indicate the responsible workgroup and all potential dependencies
-d. **Milestones** - select the dependent milestone.
+**2. Click on the right:**  
+a. **Projects** - assign to **issue_tracker.**  
+b. **Assignee** - assign relevant team members.  
+c. **Labels**- review and select labels to indicate the responsible workgroup and all potential dependencies  
+d. **Milestones** - select the dependent milestone.  
 
 
 -----------------------------------------------------------------------------------------
