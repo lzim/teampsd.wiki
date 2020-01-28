@@ -16,7 +16,7 @@
     * [document_tracker](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#document_tracker)
     * [manuscript_tracker](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#manuscript_tracker)
 * [pull_requests](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#pull_requests)
-* [Monthly Sprint Management](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#Monthly-Sprint:-Management-and-Coordination-of-Milestones-and-Action-Items)
+* [Monthly Sprint Management](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#Monthly-Sprint: Management-and-Coordination-of-Milestones-and-Action-Items)
 * [Workgroup Leads & Support Workgroups Meeting](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#workgroup-leads-&-support-workgroups-meetings)
 * [Appendices](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#appendices)
     * [Appendix 1 - issue_template](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#appendix-1--issue-template)
