@@ -8,7 +8,7 @@
 * [Governing Principles](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#Governing-Principles)
 * [Responsibilities](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#responsibilities)
 * [Workgroups](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#workgroups)
-* Interdependencies Table
+* [GitHub Labels Table](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#GitHub-Labels-Table)
 * [Definitions](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#definitions)
 * Kanban Production Management System
 * [issue_tracker](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#issue_tracker)
@@ -101,6 +101,7 @@ The table below describes all of the TeamPSD workgroups including their Workgrou
 * Task - A cognitive or kinetic behavior that consumes time. A task or group of tasks are necessary to create an outcome or deliverable.
 * Labels - A color label in GitHub that is affixed by an originator or workgroup as a dependency check and indicator of responsible workgroup for all related products and workgroups. Workgroup leads can filter by labels in the tracker to sort for their specific workgroup or other workgroups’ Kanban cards in the search bar found in the upper right-hand corner of each tracker (below). To use the filter function, use the code “label:labelname” i.e. “label:facilitate” or “label:sim_ui”. (You can use this function with other sort options as well i.e. author:lzim, etc.).
 
+### GitHub Labels Table
 * Labels shall be assigned a color, expressed in lowercase and use an underscore in lieu of a space. Below is the list of labels and their purpose:
 
 Label|Purpose
@@ -130,9 +131,6 @@ sim_export|alert to James of dependency on the export function of the sim ui
 sim_ui|alert to sim_ui workgroup lead of an issue or dependency that affects the sim_ui. The workgroup lead will evaluate sim_ui impacts and collaborate with other workgroup leads to determine an adequate resolution.
 tt_report|alert to Anthony & Stacey of dependency on tt reports
 urgent|indicates a short amount of time is available for resolution and needs to be prioritized by workgroup
-
-
-
 
 
 
