@@ -4,20 +4,20 @@
 
 * [Policy](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#policy)
 * [Scope](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#scope)
-* Purpose
-* Governing Principles
-* Responsibilities
-* Workgroups
+* [Purpose](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#Purpose)
+* [Governing Principles](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#Governing-Principles)
+* [Responsibilities](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#responsibilities)
+* [Workgroups](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#workgroups)
 * Interdependencies Table
-* Definitions
+* [Definitions](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#definitions)
 * Kanban Production Management System
-* issue_tracker
-* feature_tracker
+* [issue_tracker](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#issue_tracker)
+* [feature_tracker](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#feature_tracker)
 * Research Project Milestone Management and Coordination
-* Workgroup Lead Meetings
-* Appendices
-* Appendix 1 - Interdependencies Table
-* Appendix 2 - issue_template
+* [Workgroup Leads Meeting](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#workgroup-leads-&-support-workgroups-meetings)
+* [Appendices](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#appendices)
+* [Appendix 1 - issue_template](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#appendix-1--issue-template)
+
 
 
 
@@ -26,9 +26,9 @@
 ## Policy
 ### Scope
 This policy applies to all TeamPSD members involved with research under grants, R21DA042198, R01DA046651, IIRI01HX002521 commonly known as Modeling to Learn (MTL). This policy is subordinate to new or existing Veterans Administration (VA) policy. Any issues identified that are contrary to VA policy or federal laws should be brought to the attention of the Principal Investigator, Lindsey Zimmerman, (lindsey.zimmerman@va.gov).
-Purpose
+### Purpose
 This policy details the governing principles, definitions, responsibilities and procedures for managing cards, issues, & pull requests in the Kanban production management system for the issue_tracker, feature_tracker, document_tracker, and manuscript_tracker GitHub projects for the TeamPSD. Finally, the policy will describe how MTL and overarching research experimental design and reporting with be coordinated.
-Governing Principles
+### Governing Principles
 1. We value an open-source, transparent & reproducible workflow.
 Most of our work is public-facing with the exception of any items that include Protected Health Information (PHI) or Personally Identifiable Information (PII). All of our public materials are free to download and use. We want our insights and resources to benefit the larger community.
 We use R, a free open-source coding language and a specific file naming convention to ensure all of our materials are machine & human readable (all lower case, no spaces, with dates as yyyy_mm_dd i.e. teampsd_guiding_principles_2020_01_01).
@@ -54,7 +54,7 @@ Use emojis or humor (as appropriate) to help maintain a positive and collegial v
 We work daily with team members and partners that are experts in their respective fields, and it is easy to lose track of a complex discussion.
 We've found that reflecting-back requests and decisions in your own words has been the best method to reduce miscommunication and to keep track of all of our decisions or issues accurately. If you ever need help while scribing, always "tap" someone else on the team for assistance.
 Ask for clarification and slow down if necessary.
-Responsibilities
+### Responsibilities
 Principal Investigator - Provides overall direction and guidance to Workgroup Leads.  Coordinates research activities and prioritizes activities within the MTL program with the HQ workgroup
 Co-facilitators - Gathers field information and provides feedback to Workgroup Leads regarding the performance of a product in the teaching/learning environment. Facilitate Modeling to Learn 12 Session Program with identified clinics for the R01 and IIR grants.
 Co-investigators - Oversees the science and research dependencies across the project. 
@@ -65,7 +65,7 @@ Trains respective workgroups in changes to policy & procedures for Kanban workfl
 Estimates the time required to fulfill completion of bugs (issues) & features.
 Attends weekly Monday 8am PST / 11am EST Workgroup Leads meeting or alerts the HQ Proxy (see below) in their stead, should they not be able to attend.
 Proxy - An individual who is a member of HQ that supports a specific workgroup and can participate in the absence of the Workgroup Lead to represent the interests of a workgroup.  A Proxy has the decision-making authority of the Workgroup Lead they represent. The Workgroup Lead must still provide detailed and concise documentation of questions and scope on bugs and features related to their workgroup in the Workgroup Leads meeting agenda.
-Workgroups
+### Workgroups
 The table below describes all of the TeamPSD workgroups including their Workgroup Lead, Meeting Time, and Role. For each meeting, it is the responsibility of the Workgroup Lead or HQ point person to:
 1. Set the agenda
 2. Check RSVP’s for attendees 
@@ -116,7 +116,7 @@ VAPOR (Jennifer)
 (TBD)
 Provides veteran perspective and guidance on Modeling to Learn initiatives
 
-Definitions
+### Definitions
 Bug - An existing feature that has been developed and is not working correctly. 
 Issue - An important topic or problem for discussion. Issues are documented in the GitHub Issues tab by selecting “New Issue.”
 Deliverable - A product of a task or group of tasks. 
@@ -186,8 +186,8 @@ indicates a short amount of time is available for resolution and needs to be pri
 
 
 
-Kanban Management System
-issue_tracker
+## Kanban Management System
+### issue_tracker
 The issue_tracker is divided into 6 columns described below.  The purpose of the issue_tracker is to provide triage and track the disposition of issues that require action by one or more workgroups. Issues labeled as “bugs” will be tracked here.
 
 needs_triage - This column is the main intake for all issues assigned to the issue_tracker. All issues requiring a disposition will land here. When an issue lands in this section, any team lead may review it and alert other leads as to the action required.
@@ -198,7 +198,7 @@ under_development - Bugs that are currently under development are listed in this
 testing - Bugs that are currently being tested are listed in this column.  Some issues may skip this step and go directly from under_development to done.
 done - This column contains completed issues.  Responsible Workgroup Leads shall communicate completion of the action to the originator in the issue thread.  The originator shall review the action, indicate their satisfaction/dissatisfaction.  Once the originator is satisfied, the originator should close the issue and it will automatically go in the closed column.
 closed - This column contains issues closed by the originator from the done column. Any issue can be reopened as necessary.
-feature_tracker
+### feature_tracker
 The feature_tracker is divided into 9 columns described below.  The purpose of the feature_tracker is to report and maintain information regarding the analysis of dependencies and work-content, and track the progress of issues that require development. Issues labeled as “features” will be tracked here.
 
 work_breakdown - Validated feature requirements that have received a disposition are listed here.  Issues in this column are analyzed by Workgroup Leads for dependencies, effort content and milestones they may support (see Appendix 1 - issue_template). Issues will progress from this section to either the operations_to_do (ranked) or the research_to_do (ranked) sections.  
@@ -210,7 +210,7 @@ measurement - Features that are currently being measured (i.e. does this product
 done - This column contains completed issues.  Responsible Workgroup Leads shall communicate completion of the action to the originator in the issue thread.  The originator shall review the action, indicate their satisfaction/dissatisfaction.  Once the originator is satisfied, the originator should close the issue and it will automatically go in the closed column.
 closed - This column contains issues closed by the originator from the done column. Any issue can be reopened as necessary.
 future_release – This column contains unresolved feature ideas that would be great to include in a future MTL release, but currently is not a pressing need. 
-document_tracker
+### document_tracker
 The document_tracker is divided into 5 columns described below.  The purpose of the document_tracker is to track documentation dependencies at 5 levels for each of the 12 sessions of Modeling to Learn. There will be a card for each session of the 12 sessions in each of the 5 Kanban columns which will be closed & reopened as interdependencies get identified.
 
 Each column also has a “meta” card which is used to indicate interdependencies that are relevant to all/most of the 12 sessions as well as policy & workflow decisions specific to that documentation column.
@@ -220,7 +220,7 @@ detail_facilitators - Documentation dependencies relevant to facilitators, inclu
 document_team - Documentation dependencies relevant to TeamPSD, including cheatsheets
 dissemintate_scientists_va - Documentation dependencies relevant to co-investigators & larger scientific audience, including progress reports, code, grants, etc.
 depend_products - Documentation dependencies relevant to other MTL products, including videos
-manuscript_tracker
+### manuscript_tracker
 The manuscript_tracker is divided into 10 columns described below. The purpose of the manuscript_tracker is to track progress of manuscripts through 10 major stages until ready for publication.
 
 DO NOT post any direct manuscript content to GitHub; all drafts and related materials will be posted on the relevant OSF project. There will be a card per manuscript that moves through the tracker.
@@ -241,14 +241,14 @@ Cross-reference link the pull request by adding the #/hashtag + pull request num
 Add reviewers and assignees to the issue.
 Reviewers – Someone who needs to review the code. 
 Assignees – Gives final approval on commits, and merges and closes pull requests. HQ will review pull requests, make sure pull request is linked to appropriate card in the document_tracker, and close pull_requests as ready (merge & delete branch).
-Monthly Sprint: Management and Coordination of Master Timeline for Milestones and Action Items 
+### Monthly Sprint: Management and Coordination of Master Timeline for Milestones and Action Items 
 The main purpose of developing a monthly sprint milestone and action items timeline is to help everyone in each workgroup look into the current and following month’s timeline and organize all possible dependencies and delegations. This will meet the need of how people can see where they are needed, reduce bottlenecking, and accomplish deliverables.
 The GitHub Milestone feature will be used to track high priority goals that must be accomplished by the end of the month. Issue, feature, manuscript, and document cards will be attached to a Milestone(s). 
 Action Items on Lucid will be used to assign intermediary deliverables needed to achieve a monthly Milestone. Action Items should be added onto Lucid with respect to other Workgroups’ Milestones and Action Items.
 Milestones and Actions Items must be identified and outlined alongside their time cost (how long will it take to complete this and when is the earliest that it can be completed) by each workgroup. It is the responsibility of the Workgroup Lead to bring the draft Milestones and Action Items to the 1st Workgroup Leads meeting of each month. 
 The PI will join the 1st Workgroup Leads and Support Workgroups meeting of each month to provide clarification and guidance on that month’s Milestones and Action Items.
 
-Workgroup Leads & Support Workgroups Meetings
+## Workgroup Leads & Support Workgroups Meetings
 When?
 Workgroup Leads meetings occur every Monday from 0800 PST to 0900 PST and Support Workgroups meetings occur every Thursday from 0800 PST to 0900 PST.
 If an ad-hoc Workgroup Lead and Support Workgroups meeting is required, any lead, Co-I or the Principal Investigator may coordinate a meeting with all other leads to resolve urgencies. 
@@ -279,8 +279,8 @@ What does it affect in your workflow?
 What do you need to resolve the issue?
 When do you need it?
 
-Appendices
-Appendix 1 – Issue template 
+## Appendices
+### Appendix 1 – Issue template 
 
 Title: Deadline (to be added or edited during Workgroup Leads or Support Workgroups meeting) + Product: Short description (ex. 8/12 AGG: Missing feedback loop)
 **1. Add description:** 
