@@ -8,12 +8,15 @@
 * [Governing Principles](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#Governing-Principles)
 * [Responsibilities](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#responsibilities)
 * [Workgroups](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#workgroups)
-* [GitHub Labels Table](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#GitHub-Labels-Table)
 * [Definitions](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#definitions)
-* Kanban Production Management System
+* [GitHub Labels Table](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#GitHub-Labels-Table)
+* [Kanban Management System](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#Kanban-Management-System)
 * [issue_tracker](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#issue_tracker)
 * [feature_tracker](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#feature_tracker)
-* Research Project Milestone Management and Coordination
+* [document_tracker](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#document_tracker)
+* [manuscript_tracker](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#manuscript_tracker)
+* [pull_requests](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#pull_requests)
+* [Monthly Sprint Management](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#Monthly-Sprint:-Management-and-Coordination-of-Milestones-and-Action-Items)
 * [Workgroup Leads Meeting](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#workgroup-leads-&-support-workgroups-meetings)
 * [Appendices](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#appendices)
 * [Appendix 1 - issue_template](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#appendix-1--issue-template)
@@ -192,7 +195,7 @@ Cross-reference link the pull request by adding the #/hashtag + pull request num
 Add reviewers and assignees to the issue.
 Reviewers – Someone who needs to review the code. 
 Assignees – Gives final approval on commits, and merges and closes pull requests. HQ will review pull requests, make sure pull request is linked to appropriate card in the document_tracker, and close pull_requests as ready (merge & delete branch).
-### Monthly Sprint: Management and Coordination of Master Timeline for Milestones and Action Items 
+### Monthly Sprint: Management and Coordination of Milestones and Action Items 
 * The main purpose of developing a monthly sprint milestone and action items timeline is to help everyone in each workgroup look into the current and following month’s timeline and organize all possible dependencies and delegations. This will meet the need of how people can see where they are needed, reduce bottlenecking, and accomplish deliverables.
 * The GitHub Milestone feature will be used to track high priority goals that must be accomplished by the end of the month. Issue, feature, manuscript, and document cards will be attached to a Milestone(s). 
 * Action Items on Lucid will be used to assign intermediary deliverables needed to achieve a monthly Milestone. Action Items should be added onto Lucid with respect to other Workgroups’ Milestones and Action Items.
