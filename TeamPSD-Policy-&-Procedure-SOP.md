@@ -55,16 +55,20 @@ We work daily with team members and partners that are experts in their respectiv
 We've found that reflecting-back requests and decisions in your own words has been the best method to reduce miscommunication and to keep track of all of our decisions or issues accurately. If you ever need help while scribing, always "tap" someone else on the team for assistance.
 Ask for clarification and slow down if necessary.
 ### Responsibilities
-Principal Investigator - Provides overall direction and guidance to Workgroup Leads.  Coordinates research activities and prioritizes activities within the MTL program with the HQ workgroup
-Co-facilitators - Gathers field information and provides feedback to Workgroup Leads regarding the performance of a product in the teaching/learning environment. Facilitate Modeling to Learn 12 Session Program with identified clinics for the R01 and IIR grants.
-Co-investigators - Oversees the science and research dependencies across the project. 
-Workgroup Leads - Oversees the production and maintenance of their products in terms of quality, cost and delivery, responding to the needs of the projects as defined by co-investigators and co-facilitators
-Checks the issue_tracker, feature_tracker, document_tracker, and manuscript_tracker (as related to the workgroups) daily to identify & assign interdependencies from the labels list used as a dependency check
-Ensures that all cards are updated in the issue_tracker, feature_tracker, document_tracker, and manuscript_tracker (as relevant to the workgroup) in include a due date once they have been triaged with HQ & other workgroup leads.
-Trains respective workgroups in changes to policy & procedures for Kanban workflow.
-Estimates the time required to fulfill completion of bugs (issues) & features.
-Attends weekly Monday 8am PST / 11am EST Workgroup Leads meeting or alerts the HQ Proxy (see below) in their stead, should they not be able to attend.
-Proxy - An individual who is a member of HQ that supports a specific workgroup and can participate in the absence of the Workgroup Lead to represent the interests of a workgroup.  A Proxy has the decision-making authority of the Workgroup Lead they represent. The Workgroup Lead must still provide detailed and concise documentation of questions and scope on bugs and features related to their workgroup in the Workgroup Leads meeting agenda.
+* Principal Investigator - Provides overall direction and guidance to Workgroup Leads.  Coordinates research activities and prioritizes activities within the MTL program with the HQ workgroup
+* Co-facilitators - Gathers field information and provides feedback to Workgroup Leads regarding the performance of a product in the teaching/learning environment. Facilitate Modeling to Learn 12 Session Program with identified clinics for the R01 and IIR grants.
+* Co-investigators - Oversees the science and research dependencies across the project. 
+* Workgroup Leads - Oversees the production and maintenance of their products in terms of quality, cost and delivery, responding to the needs of the projects as defined by co-investigators and co-facilitators
+
+     1. Checks the issue_tracker, feature_tracker, document_tracker, and manuscript_tracker (as related to the workgroups) daily to identify & assign interdependencies from the labels list used as a dependency check
+     2. Ensures that all cards are updated in the issue_tracker, feature_tracker, document_tracker, and manuscript_tracker (as relevant to the workgroup) in include a due date once they have been triaged with HQ & other workgroup leads.
+     3. Trains respective workgroups in changes to policy & procedures for Kanban workflow.
+    4. Estimates the time required to fulfill completion of bugs (issues) & features.
+    5. Attends weekly Monday 8am PST / 11am EST Workgroup Leads meeting or alerts the HQ Proxy (see below) in their stead, should they not be able to attend.
+
+* Proxy - An individual who is a member of HQ that supports a specific workgroup and can participate in the absence of the Workgroup Lead to represent the interests of a workgroup.  A Proxy has the decision-making authority of the Workgroup Lead they represent. The Workgroup Lead must still provide detailed and concise documentation of questions and scope on bugs and features related to their workgroup in the Workgroup Leads meeting agenda.
+
+
 ### Workgroups
 The table below describes all of the TeamPSD workgroups including their Workgroup Lead, Meeting Time, and Role. For each meeting, it is the responsibility of the Workgroup Lead or HQ point person to:
 1. Set the agenda
@@ -74,112 +78,58 @@ The table below describes all of the TeamPSD workgroups including their Workgrou
 4. Publish the meeting to Basecamp
 5. Save Lucid audio in the TeamPSD folder: Meeting Agendas & Recordings (and backup and save any mtl.how/live recordings as relevant)
 
-Workgroup (Workgroup Lead) (Meeting Time)
-Role
-Facilitate/EES (Jane) 
-(Mon 10:00-11:00a Pacific,
-Wed 9:30-11:30a Pacific,
-*Fri 9:30-11:30a Pacific;
-3rd Friday 9:00-11:00a Pacific)
-Provides MTL program resources such as learner SEE and facilitator SAY scripts, checklists, guides, EES (Employee Education Services) brochures, and post-tests; and co-facilitates the MTL program. *Rita is the HQ point person for this workgroup.
-Grants (Lindsey)
-(Tues 10:00a-11:00a Pacific)
-Develops and maintains aims, strategies, and research plan for grants
-Headquarters (Lindsey)
-(Daily Check-In 12:30-1:00pm Pacific,
-Thurs 1:00-2:00pm Pacific,
-4th Friday 12:30-4:00pm Pacific)
-Manages oversight of all workgroups, identifying interdependencies and parallel workstreams. Provides guidance on prioritization. 
-Manuscripts, Publications, and Conferences (Lindsey)
-(Mon 9:00a-12:00p Pacific)
-(Tues 10:00a-11:00a Pacific)
-Develops and maintains manuscripts, publication schedule, authorship agreement, and conference materials
-Modeling (James & Tom)
-Builds models of systems that support clinician experimentation.
-Qualitative (David)
-(Tues 8:00a-9:00a Pacific)
-Codes team qhfd inputs for qualitative analysis and development of future fidelity materials. *Jessilyn is the HQ point person for this workgroup.
-Quantitative (Anthony)
-(Thurs 10:00a-11:00a Pacific)
-Provides data and analysis of data that supports other workgroups and research. 
-
-
-Simulation User Interface (James)
-Provides an accessible, web-based user interface for practitioners to experiment using simulation.
-Workgroup Leads & Support Workgroups (Stacey)
-(Mon 8:00a-9:00a Pacific,
-Thursday 8:00a-9:00a Pacific)
-Triage all issues that have entered into the issue-tracker triage section and identify workgroup milestones and action items for the month. 
-
-Rearrange deadlines and interdependent timelines in response to emerging issues. 
-VAPOR (Jennifer)
-(TBD)
-Provides veteran perspective and guidance on Modeling to Learn initiatives
+|Workgroup (Workgroup Lead) (Meeting Time)|Role|
+|------------------------------------------|-----|
+|Facilitate/EES (Jane) (Mon 10:00-11:00a Pacific, Wed 9:30-11:30a Pacific, Fri 9:30-11:30a Pacific; 3rd Friday 9:00-11:00a Pacific)|Provides MTL program resources such as learner SEE and facilitator SAY scripts, checklists, guides, EES (Employee Education Services) brochures, and post-tests; and co-facilitates the MTL program. *Rita is the HQ point person for this workgroup.|
+|Grants (Lindsey) (Tues 10:00a-11:00a Pacific) |Develops and maintains aims, strategies, and research plan for grants|
+|Headquarters (Lindsey) (Daily Check-In 12:30-1:00pm Pacific,Thurs 1:00-2:00pm Pacific,4th Friday 12:30-4:00pm Pacific)| Manages oversight of all workgroups, identifying interdependencies and parallel workstreams. Provides guidance on prioritization. |
+|Manuscripts, Publications, and Conferences (Lindsey) (Mon 9:00a-12:00p Pacific)(Tues 10:00a-11:00a Pacific)| Develops and maintains manuscripts, publication schedule, authorship agreement, and conference materials|
+|Modeling (James & Tom)|Builds models of systems that support clinician experimentation.|
+|Qualitative (David) (Tues 8:00a-9:00a Pacific) |Codes team qhfd inputs for qualitative analysis and development of future fidelity materials. *Jessilyn is the HQ point person for this workgroup.|
+|Quantitative (Anthony) (Thurs 10:00a-11:00a Pacific)| Provides data and analysis of data that supports other workgroups and research. |
+|Simulation User Interface (James)|Provides an accessible, web-based user interface for practitioners to experiment using simulation.|
+|Workgroup Leads & Support Workgroups (Stacey) (Mon 8:00a-9:00a Pacific, Thursday 8:00a-9:00a Pacific) | Triage all issues that have entered into the issue-tracker triage section and identify workgroup milestones and action items for the month. Rearrange deadlines and interdependent timelines in response to emerging issues. |
+|VAPOR (Jennifer) (TBD)| Provides veteran perspective and guidance on Modeling to Learn initiatives|
 
 ### Definitions
-Bug - An existing feature that has been developed and is not working correctly. 
-Issue - An important topic or problem for discussion. Issues are documented in the GitHub Issues tab by selecting “New Issue.”
-Deliverable - A product of a task or group of tasks. 
-Expedite - To move the priority of a bug or feature to the top of a queue.  Expediting is poison to a production system and should be used only in exigent circumstances.
-Feature - A characteristic, attribute or topic that requires work breakdown, research, design, development and testing. Features can be tagged as “fast_track” in order to expedite its design and development.
-Kanban - A board that contains issue cards and is used to communicate the status and priority of bugs, features, documentation, & manuscripts as they move through the production process.  There are four Kanban to manage production in the MTL program: issue_tracker, feature_tracker, document_tracker, and manuscript_tracker.
-Task - A cognitive or kinetic behavior that consumes time. A task or group of tasks are necessary to create an outcome or deliverable.
-Labels - A color label in GitHub that is affixed by an originator or workgroup as a dependency check and indicator of responsible workgroup for all related products and workgroups. Workgroup leads can filter by labels in the tracker to sort for their specific workgroup or other workgroups’ Kanban cards in the search bar found in the upper right-hand corner of each tracker (below). To use the filter function, use the code “label:labelname” i.e. “label:facilitate” or “label:sim_ui”. (You can use this function with other sort options as well i.e. author:lzim, etc.).
+* Bug - An existing feature that has been developed and is not working correctly. 
+* Issue - An important topic or problem for discussion. Issues are documented in the GitHub Issues tab by selecting “New Issue.”
+* Deliverable - A product of a task or group of tasks. 
+* Expedite - To move the priority of a bug or feature to the top of a queue.  Expediting is poison to a production system and should be used only in exigent circumstances.
+* Feature - A characteristic, attribute or topic that requires work breakdown, research, design, development and testing. Features can be tagged as “fast_track” in order to expedite its design and development.
+* Kanban - A board that contains issue cards and is used to communicate the status and priority of bugs, features, documentation, & manuscripts as they move through the production process.  There are four Kanban to manage production in the MTL program: issue_tracker, feature_tracker, document_tracker, and manuscript_tracker.
+* Task - A cognitive or kinetic behavior that consumes time. A task or group of tasks are necessary to create an outcome or deliverable.
+* Labels - A color label in GitHub that is affixed by an originator or workgroup as a dependency check and indicator of responsible workgroup for all related products and workgroups. Workgroup leads can filter by labels in the tracker to sort for their specific workgroup or other workgroups’ Kanban cards in the search bar found in the upper right-hand corner of each tracker (below). To use the filter function, use the code “label:labelname” i.e. “label:facilitate” or “label:sim_ui”. (You can use this function with other sort options as well i.e. author:lzim, etc.).
 
-Labels shall be assigned a color, expressed in lowercase and use an underscore in lieu of a space. Below is the list of labels and their purpose:
+* Labels shall be assigned a color, expressed in lowercase and use an underscore in lieu of a space. Below is the list of labels and their purpose:
 
-Label
-Purpose
-dev
-alert from James to Hiren that issues are ready to be worked on by dev
-data_ui
-alert to Anthony & Ash of dependency on the data ui
-document
-expresses a dependency for at least 1 of 5 levels (describe, detail, document, disseminate, depend) of documentation to be tracked on the document_tracker. The point person for each level of documentation will be responsible for checking the issue & feature tracker for dependencies (describe: Jane & Debbie; detail: Tom & Lindsey; document: Stacey & HQ; disseminate: Lindsey, Anthony; depend: Lindsey, Jane, & Jessilyn)
-epicenter 
-dependency on backend epicenter for mtl.how/sim, mtl.how/demo, & mtl.how/team_related_needs
-exp_section
-alert to James of dependency on the experiments section of the sim ui
-facilitate
-alert all of the facilitate workgroup to an issue that may affect facilitation (Lindsey, Jane, Debbie, Tom, David, Claire, Gayle, John, Matt, Jay, Theresa, Marcia)
-grants 
-expresses a dependency that all the co-I's will need to be alerted to at the monthly co-I meeting
-hq
-alert to HQ workgroup (Lindsey, Stacey, Rita, Jessilyn, Jennifer) to track
-i_info
-expresses a dependency on "i" information that could affect the sim UI (James & Jane), model parameters (Anthony & Ash), & master crosswalk table (James, Tom)
-manuscript
-expresses a dependency on manuscripts to be tracked on the manuscript_tracker
-master_crosswalk
-alert to James, Tom, & Andrew of dependency on the master crosswalk
-model
-alert to Tom & James of a dependency on the model workgroup
-model_params
-alert to Anthony & Ash of dependency on model parameters
-model_section
-alert to James of dependency on model section of the sim ui
-outputs_section
-alert to James of dependency on the outputs section of the sim ui
-pi
-alert to PI/Lindsey that an action or decision is necessary
-qual
-alert to David, Kathryn, Swap, Lindsey, Jessilyn, & Stacey to of dependency on the qual workgroup
-quant
-alert to Anthony & Ash of dependency on the quant workgroup
-progress_report
-alert to Lindsey of dependency on progress reports
-psych_tracker 
-denotes issues for Psych tracker work between James & Chris
-sharepoint
-alert to Anthony & Ash of dependency on the sharepoint site & splashpages
-sim_export
-alert to James of dependency on the export function of the sim ui
-sim_ui
-alert to sim_ui workgroup lead of an issue or dependency that affects the sim_ui. The workgroup lead will evaluate sim_ui impacts and collaborate with other workgroup leads to determine an adequate resolution.
-tt_report
-alert to Anthony & Stacey of dependency on tt reports
-urgent
-indicates a short amount of time is available for resolution and needs to be prioritized by workgroup
+Label|Purpose
+-----|-------
+dev|alert from James to Hiren that issues are ready to be worked on by dev
+data_ui|alert to Anthony & Ash of dependency on the data ui
+document|expresses a dependency for at least 1 of 5 levels (describe, detail, document, disseminate, depend) of documentation to be tracked on the document_tracker. The point person for each level of documentation will be responsible for checking the issue & feature tracker for dependencies (describe: Jane & Debbie; detail: Tom & Lindsey; document: Stacey & HQ; disseminate: Lindsey, Anthony; depend: Lindsey, Jane, & Jessilyn)
+epicenter|dependency on backend epicenter for mtl.how/sim, mtl.how/demo, & mtl.how/team_related_needs
+exp_section|alert to James of dependency on the experiments section of the sim ui
+facilitate|alert all of the facilitate workgroup to an issue that may affect facilitation (Lindsey, Jane, Debbie, Tom, David, Claire, Gayle, John, Matt, Jay, Theresa, Marcia)
+grants | expresses a dependency that all the co-I's will need to be alerted to at the monthly co-I meeting
+hq|alert to HQ workgroup (Lindsey, Stacey, Rita, Jessilyn, Jennifer) to track
+i_info|expresses a dependency on "i" information that could affect the sim UI (James & Jane), model parameters (Anthony & Ash), & master crosswalk table (James, Tom)
+manuscript|expresses a dependency on manuscripts to be tracked on the manuscript_tracker
+master_crosswalk|alert to James, Tom, & Andrew of dependency on the master crosswalk
+model|alert to Tom & James of a dependency on the model workgroup
+model_params|alert to Anthony & Ash of dependency on model parameters
+model_section|alert to James of dependency on model section of the sim ui
+outputs_section|alert to James of dependency on the outputs section of the sim ui
+pi|alert to PI/Lindsey that an action or decision is necessary
+qual|alert to David, Kathryn, Swap, Lindsey, Jessilyn, & Stacey to of dependency on the qual workgroup
+quant|alert to Anthony & Ash of dependency on the quant workgroup
+progress_report|alert to Lindsey of dependency on progress reports
+psych_tracker |denotes issues for Psych tracker work between James & Chris
+sharepoint|alert to Anthony & Ash of dependency on the sharepoint site & splashpages
+sim_export|alert to James of dependency on the export function of the sim ui
+sim_ui|alert to sim_ui workgroup lead of an issue or dependency that affects the sim_ui. The workgroup lead will evaluate sim_ui impacts and collaborate with other workgroup leads to determine an adequate resolution.
+tt_report|alert to Anthony & Stacey of dependency on tt reports
+urgent|indicates a short amount of time is available for resolution and needs to be prioritized by workgroup
 
 
 
@@ -190,51 +140,54 @@ indicates a short amount of time is available for resolution and needs to be pri
 ### issue_tracker
 The issue_tracker is divided into 6 columns described below.  The purpose of the issue_tracker is to provide triage and track the disposition of issues that require action by one or more workgroups. Issues labeled as “bugs” will be tracked here.
 
-needs_triage - This column is the main intake for all issues assigned to the issue_tracker. All issues requiring a disposition will land here. When an issue lands in this section, any team lead may review it and alert other leads as to the action required.
+1. needs_triage - This column is the main intake for all issues assigned to the issue_tracker. All issues requiring a disposition will land here. When an issue lands in this section, any team lead may review it and alert other leads as to the action required.
 
 
-validated_actions (ranked) - This column contains all issues that have received a “bug” disposition by a Workgroup Lead(s) and has been provided sufficient details to fix the problem.  This is a rank-ordered list based on due dates indicated in the title.  The rank-order of this section can be changed at any time. If an issue is determined to be a “feature,” it will be placed in the feature_kanban (see feature_kanban below).
-under_development - Bugs that are currently under development are listed in this column. This section may not be reprioritized, and contents are addressed first-in-first-out by respective workgroups.
-testing - Bugs that are currently being tested are listed in this column.  Some issues may skip this step and go directly from under_development to done.
-done - This column contains completed issues.  Responsible Workgroup Leads shall communicate completion of the action to the originator in the issue thread.  The originator shall review the action, indicate their satisfaction/dissatisfaction.  Once the originator is satisfied, the originator should close the issue and it will automatically go in the closed column.
-closed - This column contains issues closed by the originator from the done column. Any issue can be reopened as necessary.
+1. validated_actions (ranked) - This column contains all issues that have received a “bug” disposition by a Workgroup Lead(s) and has been provided sufficient details to fix the problem.  This is a rank-ordered list based on due dates indicated in the title.  The rank-order of this section can be changed at any time. If an issue is determined to be a “feature,” it will be placed in the feature_kanban (see feature_kanban below).
+1. under_development - Bugs that are currently under development are listed in this column. This section may not be reprioritized, and contents are addressed first-in-first-out by respective workgroups.
+1. testing - Bugs that are currently being tested are listed in this column.  Some issues may skip this step and go directly from under_development to done.
+1. done - This column contains completed issues.  Responsible Workgroup Leads shall communicate completion of the action to the originator in the issue thread.  The originator shall review the action, indicate their satisfaction/dissatisfaction.  Once the originator is satisfied, the originator should close the issue and it will automatically go in the closed column.
+1. closed - This column contains issues closed by the originator from the done column. Any issue can be reopened as necessary.
 ### feature_tracker
 The feature_tracker is divided into 9 columns described below.  The purpose of the feature_tracker is to report and maintain information regarding the analysis of dependencies and work-content, and track the progress of issues that require development. Issues labeled as “features” will be tracked here.
 
-work_breakdown - Validated feature requirements that have received a disposition are listed here.  Issues in this column are analyzed by Workgroup Leads for dependencies, effort content and milestones they may support (see Appendix 1 - issue_template). Issues will progress from this section to either the operations_to_do (ranked) or the research_to_do (ranked) sections.  
-operations_to_do (ranked) - Features that require research, design and development of products in one or more workgroups are listed here in order of priority by due date indicated in the title.  Issues here may be reprioritized at any time. 
-research_to_do (ranked) - Features that support research, evaluation and documentation efforts directly related to supporting grants or higher-headquarters reporting requirements are listed there in order of priority by due date indicated in the title. Issues here may be reprioritized at any time.
-under_development - Operations or research features under development are listed here. This section may not be reprioritized, and contents are addressed first-in-first-out by respective workgroups. 
-functional_testing - Features that are currently being tested for basic functionality (i.e. does it work?) are listed here. Some issues may skip this step and go directly from “under_development” to “done.”
-measurement - Features that are currently being measured (i.e. does this product include the functions or nuances we want?) are listed here. Some issues may skip this step and go directly from “under_development” to “done.”
-done - This column contains completed issues.  Responsible Workgroup Leads shall communicate completion of the action to the originator in the issue thread.  The originator shall review the action, indicate their satisfaction/dissatisfaction.  Once the originator is satisfied, the originator should close the issue and it will automatically go in the closed column.
-closed - This column contains issues closed by the originator from the done column. Any issue can be reopened as necessary.
-future_release – This column contains unresolved feature ideas that would be great to include in a future MTL release, but currently is not a pressing need. 
+1. work_breakdown - Validated feature requirements that have received a disposition are listed here.  Issues in this column are analyzed by Workgroup Leads for dependencies, effort content and milestones they may support (see Appendix 1 - issue_template). Issues will progress from this section to either the operations_to_do (ranked) or the research_to_do (ranked) sections.  
+1. operations_to_do (ranked) - Features that require research, design and development of products in one or more workgroups are listed here in order of priority by due date indicated in the title.  Issues here may be reprioritized at any time. 
+1. research_to_do (ranked) - Features that support research, evaluation and documentation efforts directly related to supporting grants or higher-headquarters reporting requirements are listed there in order of priority by due date indicated in the title. Issues here may be reprioritized at any time.
+1. under_development - Operations or research features under development are listed here. This section may not be reprioritized, and contents are addressed first-in-first-out by respective workgroups. 
+1. functional_testing - Features that are currently being tested for basic functionality (i.e. does it work?) are listed here. Some issues may skip this step and go directly from “under_development” to “done.”
+1. measurement - Features that are currently being measured (i.e. does this product include the functions or nuances we want?) are listed here. Some issues may skip this step and go directly from “under_development” to “done.”
+1. done - This column contains completed issues.  Responsible Workgroup Leads shall communicate completion of the action to the originator in the issue thread.  The originator shall review the action, indicate their satisfaction/dissatisfaction.  Once the originator is satisfied, the originator should close the issue and it will automatically go in the closed column.
+1. closed - This column contains issues closed by the originator from the done column. Any issue can be reopened as necessary.
+1. future_release – This column contains unresolved feature ideas that would be great to include in a future MTL release, but currently is not a pressing need. 
+
 ### document_tracker
 The document_tracker is divided into 5 columns described below.  The purpose of the document_tracker is to track documentation dependencies at 5 levels for each of the 12 sessions of Modeling to Learn. There will be a card for each session of the 12 sessions in each of the 5 Kanban columns which will be closed & reopened as interdependencies get identified.
 
 Each column also has a “meta” card which is used to indicate interdependencies that are relevant to all/most of the 12 sessions as well as policy & workflow decisions specific to that documentation column.
 
-describe_learners – Documentation dependencies relevant to learners, including SEE guides
-detail_facilitators - Documentation dependencies relevant to facilitators, including SAY guides & one-pagers
-document_team - Documentation dependencies relevant to TeamPSD, including cheatsheets
-dissemintate_scientists_va - Documentation dependencies relevant to co-investigators & larger scientific audience, including progress reports, code, grants, etc.
-depend_products - Documentation dependencies relevant to other MTL products, including videos
+1. describe_learners – Documentation dependencies relevant to learners, including SEE guides
+1. detail_facilitators - Documentation dependencies relevant to facilitators, including SAY guides & one-pagers
+1. document_team - Documentation dependencies relevant to TeamPSD, including cheatsheets
+1. dissemintate_scientists_va - Documentation dependencies relevant to co-investigators & larger scientific audience, including progress reports, code, grants, etc.
+1. depend_products - Documentation dependencies relevant to other MTL products, including videos
+
 ### manuscript_tracker
 The manuscript_tracker is divided into 10 columns described below. The purpose of the manuscript_tracker is to track progress of manuscripts through 10 major stages until ready for publication.
 
 DO NOT post any direct manuscript content to GitHub; all drafts and related materials will be posted on the relevant OSF project. There will be a card per manuscript that moves through the tracker.
-01_osf_project – OSF project is created for this manuscript with all relevant materials posted, Zotero & GitHub integrations approved, cheatsheets linked, and relevant people added
-02_authorship – Initial authorship weights and task division are identified
-03_write_analyze – Manuscript is written and materials for analysis are produced.
-04_edit – Manuscript goes under rounds of editing and revision between writing team.
-05_approve_letter – Team working on manuscript gives final approval and drafts letter to editor
-06_submit_under_review – Manuscript is submitted to relevant journals and is undergoing review
-07_revise_and_respond – Manuscript feedback is received from journals and team working on manuscript revises it accordingly
-08_resubmit – Manuscript is resubmitted to relevant journals
-09_accept – Manuscript is accepted for publishing by journals
-10_publish_publicize – Manuscript is published!
-pull_requests
+1. 01_osf_project – OSF project is created for this manuscript with all relevant materials posted, Zotero & GitHub integrations approved, cheatsheets linked, and relevant people added
+1. 02_authorship – Initial authorship weights and task division are identified
+1. 03_write_analyze – Manuscript is written and materials for analysis are produced.
+1. 04_edit – Manuscript goes under rounds of editing and revision between writing team.
+1. 05_approve_letter – Team working on manuscript gives final approval and drafts letter to editor
+1. 06_submit_under_review – Manuscript is submitted to relevant journals and is undergoing review
+1. 07_revise_and_respond – Manuscript feedback is received from journals and team working on manuscript revises it accordingly
+1. 08_resubmit – Manuscript is resubmitted to relevant journals
+1. 09_accept – Manuscript is accepted for publishing by journals
+1. 10_publish_publicize – Manuscript is published!
+
+### pull_requests
 Pull requests (unlike issue cards) do not go through the Kanban system for the four MTL projects. All pull requests should be made at the mtl.how/teampsd “Works-In-Progress” repository (instead of the mtl.how repository) unless otherwise approved by HQ. As team members open pull requests to complete tasks for issue cards, they should:
 
 Cross-reference link the pull request by adding the #/hashtag + pull request number to the relevant issue card(s).
@@ -242,42 +195,42 @@ Add reviewers and assignees to the issue.
 Reviewers – Someone who needs to review the code. 
 Assignees – Gives final approval on commits, and merges and closes pull requests. HQ will review pull requests, make sure pull request is linked to appropriate card in the document_tracker, and close pull_requests as ready (merge & delete branch).
 ### Monthly Sprint: Management and Coordination of Master Timeline for Milestones and Action Items 
-The main purpose of developing a monthly sprint milestone and action items timeline is to help everyone in each workgroup look into the current and following month’s timeline and organize all possible dependencies and delegations. This will meet the need of how people can see where they are needed, reduce bottlenecking, and accomplish deliverables.
-The GitHub Milestone feature will be used to track high priority goals that must be accomplished by the end of the month. Issue, feature, manuscript, and document cards will be attached to a Milestone(s). 
-Action Items on Lucid will be used to assign intermediary deliverables needed to achieve a monthly Milestone. Action Items should be added onto Lucid with respect to other Workgroups’ Milestones and Action Items.
-Milestones and Actions Items must be identified and outlined alongside their time cost (how long will it take to complete this and when is the earliest that it can be completed) by each workgroup. It is the responsibility of the Workgroup Lead to bring the draft Milestones and Action Items to the 1st Workgroup Leads meeting of each month. 
-The PI will join the 1st Workgroup Leads and Support Workgroups meeting of each month to provide clarification and guidance on that month’s Milestones and Action Items.
+* The main purpose of developing a monthly sprint milestone and action items timeline is to help everyone in each workgroup look into the current and following month’s timeline and organize all possible dependencies and delegations. This will meet the need of how people can see where they are needed, reduce bottlenecking, and accomplish deliverables.
+* The GitHub Milestone feature will be used to track high priority goals that must be accomplished by the end of the month. Issue, feature, manuscript, and document cards will be attached to a Milestone(s). 
+* Action Items on Lucid will be used to assign intermediary deliverables needed to achieve a monthly Milestone. Action Items should be added onto Lucid with respect to other Workgroups’ Milestones and Action Items.
+* Milestones and Actions Items must be identified and outlined alongside their time cost (how long will it take to complete this and when is the earliest that it can be completed) by each workgroup. It is the responsibility of the Workgroup Lead to bring the draft Milestones and Action Items to the 1st Workgroup Leads meeting of each month. 
+* The PI will join the 1st Workgroup Leads and Support Workgroups meeting of each month to provide clarification and guidance on that month’s Milestones and Action Items.
 
 ## Workgroup Leads & Support Workgroups Meetings
-When?
+**When?**
 Workgroup Leads meetings occur every Monday from 0800 PST to 0900 PST and Support Workgroups meetings occur every Thursday from 0800 PST to 0900 PST.
 If an ad-hoc Workgroup Lead and Support Workgroups meeting is required, any lead, Co-I or the Principal Investigator may coordinate a meeting with all other leads to resolve urgencies. 
 
-Where?
+**Where?**
 Meetings will be hosted on-line using Lucid. Regular Workgroup Lead meetings are scheduled and managed by HQ. 
 Screen-sharing will be facilitated by Adobe Connect at mtl.how/live.
 
-Goal
+**Goal**
 The goal of the meeting is to triage all issues that have entered into the issue-tracker triage section and identify workgroup interdependencies based on priorities for the week. Deadlines will be added or updated at this meeting based on changing priorities and scope.
 
 The PI will join the 1st Workgroup Leads and Support Workgroups meeting of each month. HQ will provide a draft dev/test/prod schedule outlining priorities, deliverables, and review dates across all workgroups for the month.
 
-Governing Principles
-Prepare - if something is to be presented, be sure it is loaded up to Lucid meeting 24 hours prior to meeting and added to the New Business area of the agenda.
-Document the discussion - take notes!
-Keep the meeting moving along - stay on topic.
-Stay aware of the time - a good meeting starts on time and ends on time.
+**Governing Principles**
+* Prepare - if something is to be presented, be sure it is loaded up to Lucid meeting 24 hours prior to meeting and added to the New Business area of the agenda.
+* Document the discussion - take notes!
+* Keep the meeting moving along - stay on topic.
+* Stay aware of the time - a good meeting starts on time and ends on time.
 
 Standard Agenda
-Role call
-Assign note-taker (this should be a revolving duty). Note-taker will track decisions in Lucid and next steps or questions related to issues will be tracked directly in the issue thread.
-Review and Triage open issues (on the mtl.how/issues tracker)
-Review Old business - Items that were New Business in prior meetings where an update is necessary to update or close the issue.
-Discuss New business - an item that affects the progress of an issue currently under development that may require discussion and decision.  If a lead has an item of new business, it should be entered into the agenda prior to the meeting time.  It should answer the following at a minimum:
-What is it?
-What does it affect in your workflow?
-What do you need to resolve the issue?
-When do you need it?
+* Role call
+* Assign note-taker (this should be a revolving duty). Note-taker will track decisions in Lucid and next steps or questions related to issues will be tracked directly in the issue thread.
+* Review and Triage open issues (on the mtl.how/issues tracker)
+* Review Old business - Items that were New Business in prior meetings where an update is necessary to update or close the issue.
+* Discuss New business - an item that affects the progress of an issue currently under development that may require discussion and decision.  If a lead has an item of new business, it should be entered into the agenda prior to the meeting time.  It should answer the following at a minimum:
+* What is it?
+* What does it affect in your workflow?
+* What do you need to resolve the issue?
+* When do you need it?
 
 ## Appendices
 ### Appendix 1 – Issue template 
