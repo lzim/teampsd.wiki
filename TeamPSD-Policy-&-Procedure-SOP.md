@@ -197,8 +197,8 @@ Reviewers – Someone who needs to review the code.
 Assignees – Gives final approval on commits, and merges and closes pull requests. HQ will review pull requests, make sure pull request is linked to appropriate card in the document_tracker, and close pull_requests as ready (merge & delete branch).
 ### Monthly Sprint: Management and Coordination of Milestones and Action Items 
 * The main purpose of developing a monthly sprint milestone and action items timeline is to help everyone in each workgroup look into the current and following month’s timeline and organize all possible dependencies and delegations. This will meet the need of how people can see where they are needed, reduce bottlenecking, and accomplish deliverables.
-* The GitHub Milestone feature will be used to track high priority goals that must be accomplished by the end of the month. Issue, feature, manuscript, and document cards will be attached to a Milestone(s). 
-* Action Items on Lucid will be used to assign intermediary deliverables needed to achieve a monthly Milestone. Action Items should be added onto Lucid with respect to other Workgroups’ Milestones and Action Items.
+* The GitHub Milestone feature will be used to track high priority goals that must be accomplished by the end of the month. Issue, feature, manuscript, and document cards will be attached to a Milestone(s). Click [here](https://help.github.com/en/github/managing-your-work-on-github/creating-and-editing-milestones-for-issues-and-pull-requests) on how to create milestones.
+* Action Items on Lucid will be used to assign intermediary deliverables needed to achieve a monthly Milestone. Action Items should be added onto Lucid with respect to other Workgroups’ Milestones and Action Items. Click [here](http://support.lucidmeetings.com/support/solutions/articles/16000013462-adding-and-editing-action-items) on how to create action items.
 * Milestones and Actions Items must be identified and outlined alongside their time cost (how long will it take to complete this and when is the earliest that it can be completed) by each workgroup. It is the responsibility of the Workgroup Lead to bring the draft Milestones and Action Items to the 1st Workgroup Leads meeting of each month. 
 * The PI will join the 1st Workgroup Leads and Support Workgroups meeting of each month to provide clarification and guidance on that month’s Milestones and Action Items.
 
@@ -236,7 +236,7 @@ Standard Agenda
 ## Appendices
 ### Appendix 1 – Issue template 
 
-Title: Deadline (to be added or edited during Workgroup Leads or Support Workgroups meeting) + Product: Short description (ex. 8/12 AGG: Missing feedback loop)
+Title: Deadline (to be added or edited during Workgroup Leads or Support Workgroups meeting) + Product: Short description (ex. 8/12 AGG: Missing feedback loop)  
 **1. Add description:**   
 << Paste screenshots here>>   
  
