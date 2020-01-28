@@ -2,8 +2,8 @@
 
 ## Table of Contents
 
-* [Policy](https://github.com/lzim/teampsd/wiki/_new#policy)
-* [Scope](https://github.com/lzim/teampsd/wiki/_new#scope)
+* [Policy](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#policy)
+* [Scope](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#scope)
 * Purpose
 * Governing Principles
 * Responsibilities
