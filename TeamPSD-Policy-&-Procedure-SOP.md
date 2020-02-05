@@ -32,7 +32,7 @@ This policy applies to all TeamPSD members involved with research under grants, 
 ### Purpose
 This policy details the governing principles, definitions, responsibilities and procedures for managing cards, issues, & pull requests in the Kanban production management system for the issue_tracker, feature_tracker, document_tracker, and manuscript_tracker GitHub projects for the TeamPSD. Finally, the policy will describe how MTL and overarching research experimental design and reporting with be coordinated.
 ### Governing Principles
-#### 1. We value an open-source, transparent & reproducible workflow.
+#### 1. We value an open-source, transparent & reproducible workflow
 Most of our work is public-facing with the exception of any items that include Protected Health Information (PHI) or Personally Identifiable Information (PII). All of our public materials are free to download and use. We want our insights and resources to benefit the larger community.
 We use R, a free open-source coding language and a specific file naming convention to ensure all of our materials are machine & human readable (all lower case, no spaces, with dates as yyyy_mm_dd i.e. teampsd_guiding_principles_2020_01_01).
 Use email for any private discussions. Host any private files in password-protected locations or in folders behind the VA firewall. When in doubt, ask an HQ member or err on the side of caution.
