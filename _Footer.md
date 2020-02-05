@@ -1,1 +1,0 @@
-![mtl.how/demo](https://github.com/lzim/teampsd/blob/master/resources/icons/play.png?raw=true)
