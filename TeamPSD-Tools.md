@@ -1,4 +1,4 @@
-1. Source Control
+1. Project Management
     * Github
     * OSF
     * Shared Folder
