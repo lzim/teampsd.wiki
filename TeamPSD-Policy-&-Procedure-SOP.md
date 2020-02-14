@@ -109,30 +109,15 @@ The table below describes all of the TeamPSD workgroups including their Workgrou
 
 Label|Purpose
 -----|-------
-data_ui|alert to Anthony & Ash of dependency on the data ui
-dev|alert from James to Hiren that issues are ready to be worked on by dev
 document|expresses a dependency for at least 1 of 5 levels (describe, detail, document, disseminate, depend) of documentation to be tracked on the document_tracker. The point person for each level of documentation will be responsible for checking the issue & feature tracker for dependencies (describe: Jane & Debbie; detail: Tom & Lindsey; document: Stacey & HQ; disseminate: Lindsey, Anthony; depend: Lindsey, Jane, & Jessilyn)
-epicenter|dependency on backend epicenter for mtl.how/sim, mtl.how/demo, & mtl.how/team_related_needs
-exp_section|alert to James of dependency on the experiments section of the sim ui
 facilitate|alert all of the facilitate workgroup to an issue that may affect facilitation (Lindsey, Jane, Debbie, Tom, David, Claire, Gayle, John, Matt, Jay, Theresa, Marcia)
-grants | expresses a dependency that all the co-I's will need to be alerted to at the monthly co-I meeting
 hq|alert to HQ workgroup (Lindsey, Stacey, Rita, Jessilyn, Jennifer) to track
-i_info|expresses a dependency on "i" information that could affect the sim UI (James & Jane), model parameters (Anthony & Ash), & master crosswalk table (James, Tom)
 manuscript|expresses a dependency on manuscripts to be tracked on the manuscript_tracker
-master_crosswalk|alert to James, Tom, & Andrew of dependency on the master crosswalk
-model_params|alert to Anthony & Ash of dependency on model parameters
-model_section|alert to James of dependency on model section of the sim ui
 model|alert to Tom & James of a dependency on the model workgroup
-outputs_section|alert to James of dependency on the outputs section of the sim ui
 pi|alert to PI/Lindsey that an action or decision is necessary
-progress_report|alert to Lindsey of dependency on progress reports
-psych_tracker |denotes issues for Psych tracker work between James & Chris
 qual|alert to David, Kathryn, Swap, Lindsey, Jessilyn, & Stacey to of dependency on the qual workgroup
 quant|alert to Anthony & Ash of dependency on the quant workgroup
-sharepoint|alert to Anthony & Ash of dependency on the sharepoint site & splashpages
-sim_export|alert to James of dependency on the export function of the sim ui
 sim_ui|alert to sim_ui workgroup lead of an issue or dependency that affects the sim_ui. The workgroup lead will evaluate sim_ui impacts and collaborate with other workgroup leads to determine an adequate resolution.
-tt_report|alert to Anthony & Stacey of dependency on tt reports
 urgent|indicates a short amount of time is available for resolution and needs to be prioritized by workgroup
 
 
