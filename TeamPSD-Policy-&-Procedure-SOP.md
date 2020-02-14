@@ -102,10 +102,10 @@ The table below describes all of the TeamPSD workgroups including their Workgrou
 * Feature - A characteristic, attribute or topic that requires work breakdown, research, design, development and testing. Features can be tagged as “fast_track” in order to expedite its design and development.
 * Kanban - A board that contains issue cards and is used to communicate the status and priority of bugs, features, documentation, & manuscripts as they move through the production process.  There are four Kanban to manage production in the MTL program: issue_tracker, feature_tracker, document_tracker, and manuscript_tracker.
 * Task - A cognitive or kinetic behavior that consumes time. A task or group of tasks are necessary to create an outcome or deliverable.
-* Labels - A color label in GitHub that is affixed by an originator or workgroup as a dependency check and indicator of responsible workgroup for all related products and workgroups. Workgroup leads can filter by labels in the tracker to sort for their specific workgroup or other workgroups’ Kanban cards in the search bar found in the upper right-hand corner of each tracker (below). To use the filter function, use the code “label:labelname” i.e. “label:facilitate” or “label:sim_ui”. (You can use this function with other sort options as well i.e. author:lzim, etc.).
+* Labels - A tag in GitHub that is affixed by an originator or workgroup as a means to identify the task holders for a specific issue. Workgroup leads can filter by labels in the tracker to sort for their specific workgroup or other workgroups’ Kanban cards in the search bar found in the upper right-hand corner of each tracker (below). To use the filter function, use the code “label:labelname” i.e. “label:facilitate” or “label:sim_ui”. (You can use this function with other sort options as well i.e. author:lzim, etc.). In most cases, an issue should only have 1 label at any given time.
 
 ### GitHub Labels Table
-* Labels shall be assigned a color, expressed in lowercase and use an underscore in lieu of a space. Below is the list of labels and their purpose:
+Labels shall be assigned a color, expressed in lowercase and use an underscore in lieu of a space. Below is the list of labels and their purpose:
 
 Label|Purpose
 -----|-------
@@ -129,7 +129,6 @@ vapor | *description to come*
 The issue_tracker is divided into 6 columns described below.  The purpose of the issue_tracker is to provide triage and track the disposition of issues that require action by one or more workgroups. Issues labeled as “bugs” will be tracked here.
 
 1. needs_triage - This column is the main intake for all issues assigned to the issue_tracker. All issues requiring a disposition will land here. When an issue lands in this section, any team lead may review it and alert other leads as to the action required.
-
 
 1. validated_actions (ranked) - This column contains all issues that have received a “bug” disposition by a Workgroup Lead(s) and has been provided sufficient details to fix the problem.  This is a rank-ordered list based on due dates indicated in the title.  The rank-order of this section can be changed at any time. If an issue is determined to be a “feature,” it will be placed in the feature_kanban (see feature_kanban below).
 1. under_development - Bugs that are currently under development are listed in this column. This section may not be reprioritized, and contents are addressed first-in-first-out by respective workgroups.
@@ -182,12 +181,11 @@ Cross-reference link the pull request by adding the #/hashtag + pull request num
 Add reviewers and assignees to the issue.
 Reviewers – Someone who needs to review the code. 
 Assignees – Gives final approval on commits, and merges and closes pull requests. HQ will review pull requests, make sure pull request is linked to appropriate card in the document_tracker, and close pull_requests as ready (merge & delete branch).
-### Monthly Sprint: Management and Coordination of Milestones and Action Items 
-* The main purpose of developing a monthly sprint milestone and action items timeline is to help everyone in each workgroup look into the current and following month’s timeline and organize all possible dependencies and delegations. This will meet the need of how people can see where they are needed, reduce bottlenecking, and accomplish deliverables.
+### Monthly Sprint: Management and Coordination of Milestones
+* The main purpose of developing a monthly sprint milestone timeline is to help everyone in each workgroup look into the current and following month’s timeline and organize all possible dependencies and delegations. This will meet the need of how people can see where they are needed, reduce bottlenecking, and accomplish deliverables.
 * The GitHub Milestone feature will be used to track high priority goals that must be accomplished by the end of the month. Issue, feature, manuscript, and document cards will be attached to a Milestone(s). Click [here](https://help.github.com/en/github/managing-your-work-on-github/creating-and-editing-milestones-for-issues-and-pull-requests) on how to create milestones.
-* Action Items on Lucid will be used to assign intermediary deliverables needed to achieve a monthly Milestone. Action Items should be added onto Lucid with respect to other Workgroups’ Milestones and Action Items. Once added, Action Items will populate in the Lucid calendar and the calendar screenshot will be included in the weekly TeamPSD TeamTime Report. Any review needs should be scheduled into existing meetings. Click [here](http://support.lucidmeetings.com/support/solutions/articles/16000013462-adding-and-editing-action-items) on how to create action items.
-* Milestones and Actions Items must be identified and outlined alongside their time cost (how long will it take to complete this and when is the earliest that it can be completed) by each workgroup. It is the responsibility of the Workgroup Lead to bring the draft Milestones and Action Items to the 1st Workgroup Leads meeting of each month. 
-* The PI will join the 1st Workgroup Leads and Support Workgroups meeting of each month to provide clarification and guidance on that month’s Milestones and Action Items. The 4th Tuesday All Hands meeting will be used to celebrate the successes and completion of each workgroup's monthly milestones.
+* Milestones must be identified and outlined alongside their time cost (how long will it take to complete this and when is the earliest that it can be completed) by each workgroup. It is the responsibility of the Workgroup Lead to bring the draft Milestones to the 1st Workgroup Leads meeting of each month. 
+* The PI will join the 1st Workgroup Leads and Support Workgroups meeting of each month to provide clarification and guidance on that month’s Milestones. The 4th Tuesday All Hands meeting will be used to celebrate the successes and completion of each workgroup's monthly milestones.
 
 ## Workgroup Leads & Support Workgroups Meetings
 **When?**
@@ -229,8 +227,8 @@ Title: Deadline (to be added or edited during Workgroup Leads or Support Workgro
  
 **2. Click on the right:**  
 a. **Projects** - assign to **issue_tracker.**  
-b. **Assignee** - assign relevant team members.  
-c. **Labels**- review and select labels to indicate the responsible workgroup and all potential dependencies  
+b. **Assignee** - assign the team member producing work for the issue.  
+c. **Labels**- review and select a label to indicate the responsible workgroup   
 d. **Milestones** - select the dependent milestone.  
 
 
