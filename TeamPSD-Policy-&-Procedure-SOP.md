@@ -118,7 +118,9 @@ pi|alert to PI/Lindsey that an action or decision is necessary
 qual|alert to David, Kathryn, Swap, Lindsey, Jessilyn, & Stacey to of dependency on the qual workgroup
 quant|alert to Anthony & Ash of dependency on the quant workgroup
 sim_ui|alert to sim_ui workgroup lead of an issue or dependency that affects the sim_ui. The workgroup lead will evaluate sim_ui impacts and collaborate with other workgroup leads to determine an adequate resolution.
-urgent|indicates a short amount of time is available for resolution and needs to be prioritized by workgroup
+urgent|indicates a short amount of time is available for resolution and needs to be prioritized by workgroup  
+ees | *description to come*
+vapor | *description to come*
 
 
 
