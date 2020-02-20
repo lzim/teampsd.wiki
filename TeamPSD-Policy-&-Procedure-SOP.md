@@ -174,13 +174,21 @@ DO NOT post any direct manuscript content to GitHub; all drafts and related mate
 1. 09_accept – Manuscript is accepted for publishing by journals
 1. 10_publish_publicize – Manuscript is published!
 
-### pull_requests
-Pull requests (unlike issue cards) do not go through the Kanban system for the four MTL projects. All pull requests should be made at the mtl.how/teampsd “Works-In-Progress” repository (instead of the mtl.how repository) unless otherwise approved by HQ. As team members open pull requests to complete tasks for issue cards, they should:
+### pull_requests are used to edit many types of files on Team PSD.
+#### There are differences between pull requests for code and pull requests for documentation.
 
-Cross-reference link the pull request by adding the #/hashtag + pull request number to the relevant issue card(s).
-Add reviewers and assignees to the issue.
-Reviewers – Someone who needs to review the code. 
-Assignees – Gives final approval on commits, and merges and closes pull requests. HQ will review pull requests, make sure pull request is linked to appropriate card in the document_tracker, and close pull_requests as ready (merge & delete branch).
+Updates to _MTL_ documentation are tracked in the **document_tracker.**
+The **document_tracker** represents the entire corpus of _Modeling to Learn_ documentation at any given time.
+The **document_tracker** state for any _MTL_ release is that all cards in the tracker are "closed."
+This means that that all documentation is up-to-date, was reviewed and moved to production consistent with the current release of _Modeling to Learn_.
+Each card in the **document_tracker** includes a **checklist** that must be completed before the document is ready for release. 
+
+Pull requests that are completed based on a **document_tracker** checklist should reference both the **document_tracker** card, the GitHub task issue assigned to them using cross-referencing with the relevant #/hashtag number.
+
+**LZ Edits are still needed below here Feb. 20, 2020**
+Reviewers – Workgroup leads will develop code review procedures in their own workgroups. Including who will regularly review and merge pull requests each morning. Reviewers provide the final approval on commits, and merges and closes pull requests(merge & delete branch). 
+Assignees – Execute the task by creating a pull requests, make sure pull request is linked to appropriate card in the document_tracker, and the issue task that describes   
+
 ### Monthly Sprint: Management and Coordination of Milestones
 * The main purpose of developing a monthly sprint milestone timeline is to help everyone in each workgroup look into the current and following month’s timeline and organize all possible dependencies and delegations. This will meet the need of how people can see where they are needed, reduce bottlenecking, and accomplish deliverables.
 * The GitHub Milestone feature will be used to track high priority goals that must be accomplished by the end of the month. Issue, feature, manuscript, and document cards will be attached to a Milestone(s). Click [here](https://help.github.com/en/github/managing-your-work-on-github/creating-and-editing-milestones-for-issues-and-pull-requests) on how to create milestones.
