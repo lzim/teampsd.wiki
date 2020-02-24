@@ -1,5 +1,3 @@
-<script src="mermaid.min.js"></script>
-<script>mermaid.initialize({startOnLoad:true});</script>
 
 1. Project Management
     * Github
