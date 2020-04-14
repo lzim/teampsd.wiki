@@ -11,7 +11,7 @@
 * [Definitions](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#definitions)
 * [GitHub Labels Table](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#GitHub-Labels-Table)
 * [Kanban Management System](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#Kanban-Management-System)
-    * [issue_tracker](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#issue_tracker)
+    * [bug_tracker](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#bug_tracker)
     * [feature_tracker](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#feature_tracker)
     * [document_tracker](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#document_tracker)
     * [manuscript_tracker](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#manuscript_tracker)
@@ -63,7 +63,7 @@ Ask for clarification and slow down if necessary.
 * Co-investigators - Oversees the science and research dependencies across the project. 
 * Workgroup Leads - Oversees the production and maintenance of their products in terms of quality, cost and delivery, responding to the needs of the projects as defined by co-investigators and co-facilitators
 
-     1. Checks the issue_tracker, feature_tracker, document_tracker, and manuscript_tracker (as related to the workgroups) daily to identify & assign interdependencies from the labels list used as a dependency check
+     1. Checks the bug_tracker, feature_tracker, document_tracker, and manuscript_tracker (as related to the workgroups) daily to identify & assign interdependencies from the labels list used as a dependency check
      2. Ensures that all cards are updated in the issue_tracker, feature_tracker, document_tracker, and manuscript_tracker (as relevant to the workgroup) in include a due date once they have been triaged with HQ & other workgroup leads.
      3. Trains respective workgroups in changes to policy & procedures for Kanban workflow.
     4. Estimates the time required to fulfill completion of bugs (issues) & features.
@@ -99,8 +99,8 @@ The table below describes all of the TeamPSD workgroups including their Workgrou
 * Issue - An important topic or problem for discussion. Issues are documented in the GitHub Issues tab by selecting “New Issue.”
 * Deliverable - A product of a task or group of tasks. 
 * Expedite - To move the priority of a bug or feature to the top of a queue.  Expediting is poison to a production system and should be used only in exigent circumstances.
-* Feature - A characteristic, attribute or topic that requires work breakdown, research, design, development and testing. Features can be tagged as “fast_track” in order to expedite its design and development.
-* Kanban - A board that contains issue cards and is used to communicate the status and priority of bugs, features, documentation, & manuscripts as they move through the production process.  There are four Kanban to manage production in the MTL program: issue_tracker, feature_tracker, document_tracker, and manuscript_tracker.
+* Feature - A characteristic, attribute or topic that requires work breakdown, research, design, development and testing. Features can be tagged as “fast_track” in order to expedite its design and development. Features are documented in the GitHub Issues tab by selecting “New Feature”
+* Kanban - A board that contains issue cards and is used to communicate the status and priority of bugs, features, documentation, & manuscripts as they move through the production process.  There are four Kanban to manage production in the MTL program: bug_tracker, feature_tracker, document_tracker, and manuscript_tracker.
 * Task - A cognitive or kinetic behavior that consumes time. A task or group of tasks are necessary to create an outcome or deliverable.
 * Labels - A tag in GitHub that is affixed by an originator or workgroup as a means to identify the task holders for a specific issue. Workgroup leads can filter by labels in the tracker to sort for their specific workgroup or other workgroups’ Kanban cards in the search bar found in the upper right-hand corner of each tracker (below). To use the filter function, use the code “label:labelname” i.e. “label:facilitate” or “label:sim_ui”. (You can use this function with other sort options as well i.e. author:lzim, etc.). In most cases, an issue should only have 1 label at any given time.
 
@@ -125,7 +125,7 @@ vapor | *description to come*
 
 
 ## Kanban Management System
-### issue_tracker
+### bug_tracker
 The issue_tracker is divided into 6 columns described below.  The purpose of the issue_tracker is to provide triage and track the disposition of issues that require action by one or more workgroups. Issues labeled as “bugs” will be tracked here.
 
 1. needs_triage - This column is the main intake for all issues assigned to the issue_tracker. All issues requiring a disposition will land here. When an issue lands in this section, any team lead may review it and alert other leads as to the action required.
