@@ -35,7 +35,9 @@ User-customer Requirement: A needed capability or a solution to a problem that m
 ## New Product Design and Development Process
 The process shown in Figure 1 – New Product Design and Development Process is a schematic of how we gather essential requirements, create technical specifications, create a good design to answer the requirements and then build the product in a short time. The process seeks to promote concurrent updates and development in other workgroup areas, remove obstacles from product development and reduce time from the identification of new requirements to implementing the new idea into production. 
 
+![image](https://user-images.githubusercontent.com/60201706/79516387-180bc000-8000-11ea-8747-6c94e7fa5366.png)
 Figure 1 – New Product Design and Development Process.
+
 ## Cross-functional Coordination and Work Breakdown
   When a new requirement is identified in an issue it will flow through the issue_tracker triage section.  There it will be reviewed by Workgroup Leads and they will determine its disposition in accordance with the Team PSD Policy and Procedure Standing Operating Procedure (SOP), Kanban Management System shown here [Team PSD SOP](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP#Kanban-Management-System).  If an issue is not identified as a new feature, it shall be corrected as is appropriate using the Break-Fix cycle described later in the document.
   
@@ -102,7 +104,7 @@ Versioning is a method of providing product alignment and control. Major version
     - An algorithm that outlines the workflow, how the user will interact with the system, and how the system will respond. Each step will be aligned, wherever possible with a corresponding functional requirement for easy cross-reference. 
     - Visual element mock-ups of screens, pop ups, tiles, buttons and related visuals that will appear as indicated in the algorithm. Mock-ups will have a high degree of fidelity with the graphical outputs of the test version of the application. 
 
-
+![image](https://user-images.githubusercontent.com/60201706/79516435-41c4e700-8000-11ea-93a0-e71910b35556.png)
 Figure 2 – Wire Frames Example
 
 ## Prototypes
