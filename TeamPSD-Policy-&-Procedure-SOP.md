@@ -16,7 +16,7 @@
     * [document_tracker](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#document_tracker)
     * [manuscript_tracker](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#manuscript_tracker)
 * [pull_requests](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#pull_requests)
-* [Monthly Sprint Management](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#Monthly-Sprint-Management-and-Coordination-of-Milestones-and-Action-Items)
+* [Monthly Sprint Management](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#Monthly-Sprint-Management-and-Coordination-of-Milestones)
 * [Workgroup Leads & Support Workgroups Meeting](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#workgroup-leads-&-support-workgroups-meetings)
 * [Appendices](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#appendices)
     * [Appendix 1 - issue_template](https://github.com/lzim/teampsd/wiki/TeamPSD-Policy-%26-Procedure-SOP/#appendix-1--issue-template)
@@ -143,7 +143,6 @@ The feature_tracker is divided into 9 columns described below.  The purpose of t
 1. research_to_do (ranked) - Features that support research, evaluation and documentation efforts directly related to supporting grants or higher-headquarters reporting requirements are listed there in order of priority by due date indicated in the title. Issues here may be reprioritized at any time.
 1. under_development - Operations or research features under development are listed here. This section may not be reprioritized, and contents are addressed first-in-first-out by respective workgroups. 
 1. functional_testing - Features that are currently being tested for basic functionality (i.e. does it work?) are listed here. Some issues may skip this step and go directly from “under_development” to “done.”
-1. measurement - Features that are currently being measured (i.e. does this product include the functions or nuances we want?) are listed here. Some issues may skip this step and go directly from “under_development” to “done.”
 1. done - This column contains completed issues.  Responsible Workgroup Leads shall communicate completion of the action to the originator in the issue thread.  The originator shall review the action, indicate their satisfaction/dissatisfaction.  Once the originator is satisfied, the originator should close the issue and it will automatically go in the closed column.
 1. closed - This column contains issues closed by the originator from the done column. Any issue can be reopened as necessary.
 1. future_release – This column contains unresolved feature ideas that would be great to include in a future MTL release, but currently is not a pressing need. 
